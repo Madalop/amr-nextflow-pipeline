@@ -1,0 +1,25 @@
+# Nextflow
+.nextflow*
+work/
+results/
+trace.txt
+timeline.html
+report.html
+*.log
+
+# Sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.vcf
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+execution_report.html
